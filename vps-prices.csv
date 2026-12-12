@@ -1,0 +1,10 @@
+provider,plan,vcpu,memory,storage,bandwidth,hourly_usd,monthly_usd,billing,scraped_on,source
+Vultr,Regular Performance (entry),1,512 MB,10 GB SSD,0.5 TB,,2.50,Hourly or monthly,2026-12-12,https://serverbudget.com/digitalocean-vs-vultr-vs-hostinger
+Vultr,Regular Performance (1 GB),1,1 GB,25 GB SSD,1 TB,,5.00,Hourly or monthly,2026-12-12,https://serverbudget.com/digitalocean-vs-vultr-vs-hostinger
+DigitalOcean,Shared CPU (entry),1,512 MiB (basic),10 GB SSD,0.5 TB,,4.00,Hourly or monthly,2026-12-12,https://serverbudget.com/digitalocean-vs-vultr-vs-hostinger
+DigitalOcean,Premium Shared,1,1 GB,25 GB NVMe,1 TB,,7.00,Hourly or monthly,2026-12-12,https://serverbudget.com/digitalocean-vs-vultr-vs-hostinger
+Hostinger,KVM 1 (promo),1,4 GB,50 GB NVMe,4 TB,,6.49,"Monthly (renews $11.99)",2026-12-12,https://serverbudget.com/digitalocean-vs-vultr-vs-hostinger
+DigitalOcean,Basic 512 MiB,1,512 MiB,10 GiB SSD,500 GiB,0.00595,4.00,Per-second meter with monthly cap,2026-12-12,https://serverbudget.com/cheap-vps-entry-price
+DigitalOcean,Basic 1 GiB,1,1 GiB,25 GiB SSD,1000 GiB,0.00893,6.00,Per-second meter with monthly cap,2026-12-12,https://serverbudget.com/cheap-vps-entry-price
+DigitalOcean,Basic 2 GiB,2,2 GiB,60 GiB SSD,3000 GiB,0.02679,18.00,Per-second meter with monthly cap,2026-12-12,https://serverbudget.com/cheap-vps-entry-price
+DigitalOcean,Basic 16 GiB,8,16 GiB,320 GiB SSD,6000 GiB,0.14286,96.00,Per-second meter with monthly cap,2026-12-12,https://serverbudget.com/cheap-vps-entry-price
